@@ -53,7 +53,7 @@
             </li>
 
             <li class="nav-item">
-                <a class="nav-link" href="index.html">
+                <a class="nav-link" href="{{ route('profil')}}">
                     <i class="fas fa-fw fa-tachometer-alt"></i>
                     <span>Profile</span></a>
             </li>
@@ -63,13 +63,13 @@
                 MASTER
             </div>
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('akses')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Hak Akses</span></a>
             </li>
 
              <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('pengguna')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Pengguna</span></a>
             </li>
@@ -80,13 +80,13 @@
             </div>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('kategori')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Kategori Layanan</span></a>
             </li>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('layanan')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Layanan</span></a>
             </li>
@@ -97,13 +97,13 @@
             </div>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('laporan')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Laporan</span></a>
             </li>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('buku')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Buku Manual</span></a>
             </li>
@@ -113,13 +113,13 @@
             </div>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('menu')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Menu</span></a>
             </li>
 
             <li class="nav-item">
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="{{ route('role')}}">
                     <i class="fas fa-fw fa-chart-area"></i>
                     <span>Role Menu</span></a>
             </li>
